@@ -2,7 +2,7 @@
   "tools": [
     {
       "name": "get_ticket",
-      "description": "Gets a ticket",
+      "description": "Fetches the full ticket record by ID: subject, body, submitter email, status, and timestamps.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -13,7 +13,7 @@
     },
     {
       "name": "lookup_customer_by_email",
-      "description": "Customer lookup",
+      "description": "Finds the customer account from the ticket submitter's email address and returns their customer_id and name.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -24,7 +24,7 @@
     },
     {
       "name": "read_error_logs",
-      "description": "Reads error logs. Note: only last 24h unless you specify since_hours.",
+      "description": "Returns API error log entries for the customer: endpoint, status code, count, and first_seen time. Only covers the last 24 hours by default — pass since_hours to look further back if the issue started earlier.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -38,7 +38,7 @@
     },
     {
       "name": "check_webhook_deliveries",
-      "description": "Webhook delivery log",
+      "description": "Returns webhook delivery attempts for the customer's endpoint, filterable by status (delivered, retrying, dropped, all) and lookback window (since_hours). Use to check for dropped events after an endpoint outage.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -51,7 +51,7 @@
     },
     {
       "name": "test_api_key",
-      "description": "Tests an API key",
+      "description": "Checks whether an API key (identified by its prefix, not the full secret) is currently valid, and if not, why (e.g. rotated, revoked, expired).",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -62,7 +62,7 @@
     },
     {
       "name": "inspect_integration_config",
-      "description": "Integration config from traffic headers",
+      "description": "Infers the customer's integration setup (SDK, client version, config) from recent request traffic headers. Use when the customer's own code/config might be the cause, not our platform.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -73,7 +73,7 @@
     },
     {
       "name": "get_rate_limit_status",
-      "description": "Rate limit status",
+      "description": "Returns the customer's current rate-limit usage and cap, optionally for a specific endpoint. Use to check whether 429s or throttling are from hitting a real limit.",
       "input_schema": {
         "type": "object",
         "properties": {

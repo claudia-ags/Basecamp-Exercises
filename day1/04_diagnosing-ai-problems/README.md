@@ -12,7 +12,7 @@ Meridian runs an AI agent that triages support tickets: a coordinator that hands
 
 ## Before you start
 
-You'll work this the way you'd work a stalled client system in real life: poke it, watch what it does, form a theory, change one thing, and see if the number moves.
+You'll work this the way you'd work a stalled client system in real life: poke it, watch what it does, form a theory, change one thing, and see if the number moves.v
 
 About that number. Every time you run the scoreboard it doesn't run the system once. It runs the same support ticket five times and reports how often the agent actually resolved it. One clean run proves nothing. An agent's choices wobble from run to run, so you read the rate, not any single attempt. That rate, and the cost beside it, is your evaluation: the feedback you use to decide what to change and whether the change worked. Every scoreboard run is also appended to `runs.jsonl` and replayed as a RUN HISTORY block under the scoreboard, so your baseline stays on screen while you work.
 

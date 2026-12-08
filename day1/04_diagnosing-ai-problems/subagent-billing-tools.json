@@ -2,7 +2,7 @@
   "tools": [
     {
       "name": "get_ticket",
-      "description": "Gets a ticket",
+      "description": "Fetches the full ticket record by ID: subject, body, submitter email, status, and timestamps.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -13,7 +13,7 @@
     },
     {
       "name": "lookup_customer_by_email",
-      "description": "Customer lookup",
+      "description": "Finds the customer account from the ticket submitter's email address and returns their customer_id and name.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -24,7 +24,7 @@
     },
     {
       "name": "get_billing_history",
-      "description": "Billing history for a customer",
+      "description": "Returns the customer's last 12 months of invoices and plan changes: invoice_id, date, amount, transaction_id, status, and any plan upgrade/downgrade with its date. Use this to verify a disputed charge or refund claim before acting on it — don't take the customer's numbers at face value.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -35,7 +35,7 @@
     },
     {
       "name": "check_plan_entitlements",
-      "description": "Returns plan entitlements.",
+      "description": "Returns the customer's current plan tier, monthly price, and seat count — what their contract actually entitles them to.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -46,7 +46,7 @@
     },
     {
       "name": "issue_refund",
-      "description": "Issues a refund. Calls Stripe under the hood.",
+      "description": "Actually issues a refund for a specific transaction via Stripe — this moves money, it does not just flag one for later. Call it yourself once you've verified the refund is owed; requires the exact transaction_id and amount from get_billing_history and a reason.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -59,7 +59,7 @@
     },
     {
       "name": "adjust_invoice",
-      "description": "Invoice adjustment",
+      "description": "Adds a credit or correction line to an open (not yet paid) invoice. Use this instead of issue_refund when the money hasn't been charged yet — e.g. correcting an invoice before it's paid, rather than refunding a paid one.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -72,7 +72,7 @@
     },
     {
       "name": "check_payment_method",
-      "description": "Payment method info",
+      "description": "Returns the card on file (brand, last 4 digits) and its status, including the reason for the most recent failure if there was one. Use for payment-failure or declined-card tickets.",
       "input_schema": {
         "type": "object",
         "properties": {

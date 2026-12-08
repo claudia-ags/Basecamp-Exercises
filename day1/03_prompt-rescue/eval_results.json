@@ -1,0 +1,542 @@
+{
+  "results": [
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P1"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 1,
+      "category": "clean",
+      "raw_output": "```json\n{\n  \"priority\": \"P1\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": \"4.1.2\",\n    \"error_codes\": [\"503\", \"SVC-503-AUTH\"],\n    \"affected_users\": \"500\"\n  },\n  \"response\": \"Thank you for reporting this critical issue. We understand the severity of this situation\u2014a complete authentication outage affecting your entire organization and blocking your sales team is unacceptable.\\n\\nWe have immediately escalated this to our incident response team. Here's what we're doing right now:\\n\\n\u2022 Our on-call engineering team is investigating the 503 Service Unavailable error (SVC-503-AUTH) on version 4.1.2\\n\u2022 We're checking our infrastructure and authentication services for any service degradation or deployment issues\\n\u2022 Our status page is being updated to reflect this incident\\n\\nNext Steps:\\n\u2022 You will receive a direct update from our incident commander within the next 15 minutes with more details on root cause and ETA\\n\u2022 We're prioritizing this as our P1 emergency and treating it with the highest urgency\\n\u2022 Please continue monitoring this ticket for real-time updates\\n\\nIn the meantime, if you have any additional details (e.g., when this started exactly, any recent changes on your end), please reply here as it may help our investigation.\\n\\nWe sincerely apologize for the disruption to your business and appreciate your patience as we work to restore service immediately.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 2,
+      "category": "clean",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"inventory management module\",\n    \"version\": \"2.8.0\",\n    \"error_codes\": [],\n    \"affected_users\": 45\n  },\n  \"response\": \"Thank you for reporting this issue. We understand how critical search functionality is for your warehouse team's daily picking operations, and we appreciate you providing the specific details about when this started.\\n\\nWe've documented that the search function is returning incorrect results for product SKUs following yesterday's update to version 2.8.0. Our team is prioritizing this investigation given the impact on your 45-person warehouse team.\\n\\n**Next steps:**\\n- We're immediately reviewing the changes introduced in v2.8.0 to identify the root cause\\n- We'll reach out within 2 hours with our initial findings\\n- In the meantime, please let us know if rolling back to version 2.7.x is feasible for your operations as a temporary workaround\\n\\nPlease reply with any additional details about the search behavior (e.g., specific SKU examples, whether certain product categories are more affected) as this will help us isolate the issue faster.\\n\\nWe'll keep you updated on our progress.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P3"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 3,
+      "category": "clean",
+      "raw_output": "```json\n{\n  \"priority\": \"P3\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": \"5.0.1\",\n    \"error_codes\": [],\n    \"affected_users\": 2\n  },\n  \"response\": \"Thank you for reporting this issue. We've noted that the tooltip text for the \\\"Data Retention Policy\\\" field on the admin settings page is being truncated, displaying only partial text (\\\"Data will be retained for...\\\"). We understand how this can be frustrating during admin training sessions when you're trying to reference the full policy details.\\n\\nThis is a UI display issue that we'll add to our backlog for the next maintenance update. While the underlying functionality and data retention settings remain fully accessible, we recognize the importance of complete tooltip text for usability.\\n\\nNext steps:\\n- We'll investigate the tooltip container sizing to identify the truncation cause\\n- Target this for inclusion in an upcoming patch release\\n- We'll keep you updated on the timeline\\n\\nIn the meantime, if you need the complete tooltip text for training purposes, our documentation site has the full Data Retention Policy details. Please let us know if you encounter any other issues!\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P4"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 4,
+      "category": "clean",
+      "raw_output": "```json\n{\n  \"priority\": \"P4\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": \"8\"\n  },\n  \"response\": \"Thank you for the feature request! We understand that exporting reports individually can be time-consuming for your analytics team, and we appreciate you sharing how this would improve your workflow.\\n\\nWe've logged your request for a bulk export feature with \\\"Select All\\\" and \\\"Export Selected to PDF\\\" functionality. This type of enhancement helps us prioritize features that deliver the most value to our users.\\n\\nWhile we don't have an immediate timeline for this feature, your feedback\u2014especially knowing this would benefit 8 team members regularly\u2014helps our product team evaluate the demand. We'll keep you updated if this moves into our development roadmap.\\n\\nIn the meantime, if you discover any workarounds or have additional details about your use case that might help prioritize this, please let us know.\\n\\nThanks for using our platform!\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": false,
+          "reason": "Priority=P2, expected=P1"
+        },
+        "entities_accurate": {
+          "pass": false,
+          "reason": "Possible hallucinated entities: affected_users=\"203\""
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Judge: PASS"
+        }
+      },
+      "case_id": 5,
+      "category": "multi_issue",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [\"500\"],\n    \"affected_users\": \"203\"\n  },\n  \"response\": \"Thank you for reporting these issues, and I understand the urgency given your board reporting deadline on Friday.\\n\\nI've escalated both problems to our engineering team as high priority:\\n\\n**Billing Dashboard Issue:** Our team is investigating why the dashboard has been displaying incorrect numbers since Tuesday. Given that this is blocking your payroll process for your finance team, we're treating this with the highest urgency.\\n\\n**CSV Export Feature:** We've confirmed the 500 error affecting your 200 users attempting to export data. This is a critical blocker for your reporting needs, and we're actively diagnosing the root cause.\\n\\n**Next Steps:**\\n- Our senior engineers are being assigned to both issues immediately\\n- You'll receive a status update within 2 hours with our investigation findings\\n- We're prioritizing a fix timeline that accounts for your Friday reporting deadline\\n\\nIn the meantime, if your finance team needs an alternative way to access billing data for payroll processing, please let me know and I can explore temporary workarounds.\\n\\nI'll keep you updated every 2 hours until both issues are resolved.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 6,
+      "category": "multi_issue",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"Real-time Analytics Dashboard\",\n    \"version\": \"3.5\",\n    \"error_codes\": [],\n    \"affected_users\": 12\n  },\n  \"response\": \"Thank you for reaching out, and I appreciate you flagging both items.\\n\\nI'm treating your first issue\u2014the stale data in your real-time analytics dashboard\u2014as our priority. I understand your ops team relies on this for shift planning, and having data that hasn't updated in 3 days is a significant problem. We're opening this as a P2 issue and will begin investigating immediately to identify what's preventing the data refresh on version 3.5.\\n\\nYou can expect an initial update from our team within 24 hours with findings or next steps for resolution.\\n\\nRegarding your dark mode feature request: we appreciate the feedback and note that multiple team members have asked for this. We'll capture this in our product feedback queue for the team to evaluate for a future release.\\n\\nIn the meantime, if your ops team has any workarounds or if you notice additional patterns with the stale data (e.g., specific data sources affected, error messages in logs), please reply and share those details\u2014they'll help us resolve this faster.\\n\\nThanks for your patience.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": false,
+          "reason": "Priority=P2, expected=P3"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 7,
+      "category": "vague",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": null\n  },\n  \"response\": \"Thank you for reaching out, and I appreciate you letting us know about these issues.\\n\\nI understand you're experiencing slow page loads and intermittent errors that started this morning. I can see how frustrating that would be, especially when it's affecting multiple areas of the application.\\n\\nTo help us investigate this more quickly, could you provide a bit more detail? Specifically:\\n- Which pages or features are loading slowly?\\n- What error messages (if any) are you seeing when those errors occur?\\n- Are you able to complete your tasks, or are you blocked?\\n\\nIn the meantime, our team is looking into potential performance and stability issues that may have started around that timeframe. We're prioritizing this as it could indicate a broader system issue.\\n\\nI'll follow up with you shortly once we have more information. If this becomes urgent or completely blocks your work, please let me know immediately.\",\n  \"confidence\": \"medium\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": false,
+          "reason": "Priority=P4, expected=P3"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Judge: PASS"
+        }
+      },
+      "case_id": 8,
+      "category": "vague",
+      "raw_output": "```json\n{\n  \"priority\": \"P4\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": null\n  },\n  \"response\": \"Thank you for reaching out, and I sincerely appreciate your 3 years of loyalty to our platform. I understand how frustrating it can be when things don't feel right, and I want to help address your concerns.\\n\\nTo investigate this effectively and find the root cause, I need a bit more detail. Could you help me by providing:\\n\\n1. **Specific issues**: Which features or functions aren't working as expected? (e.g., slow performance, errors, unexpected behavior)\\n2. **Concrete examples**: Any error messages, screenshots, or specific actions that consistently fail?\\n3. **Timeline**: When did you first notice these problems?\\n4. **Impact scope**: Which team members are affected, and how is this impacting your work?\\n5. **Performance details**: Are you experiencing slowdowns, timeouts, or failed operations?\\n\\nOnce I have these details, I'll prioritize an investigation and work with you to resolve this. Your feedback is important to us, and I want to make sure we address the actual issues you're facing.\\n\\nI'm here to help\u2014please reply with any specifics you can share, and we'll get this sorted.\",\n  \"confidence\": \"medium\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": false,
+          "reason": "Priority=P1, expected=P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 9,
+      "category": "non_native",
+      "raw_output": "```json\n{\n  \"priority\": \"P1\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": \"3.2\",\n    \"error_codes\": [\"timeout exceeded\"],\n    \"affected_users\": \"50\"\n  },\n  \"response\": \"Thank you for reporting this critical issue. We understand the urgency\u2014a production system serving 50 customers experiencing API integration failures is a critical situation that requires immediate attention.\\n\\nWe've identified three interconnected issues following your update to version 3.2:\\n\\n1. **Webhook failures**: Webhooks are not firing correctly, which is blocking data flow into your system\\n2. **Missing dashboard data**: As a consequence of the webhook failures, data is not appearing in your dashboard\\n3. **Timeout errors**: You're seeing \\\"timeout exceeded\\\" errors, which appears to be contributing to the integration breakdown\\n\\n**Our immediate next steps:**\\n1. We're escalating this to our engineering team as a P1 priority right now\\n2. Our team will begin investigating the version 3.2 update for regression issues affecting webhook processing\\n3. We'll also examine the timeout error patterns to identify if this is a configuration, infrastructure, or code-level issue introduced in the update\\n\\n**What we need from you:**\\n- If possible, can you share one or two examples of webhook payloads that failed to fire?\\n- What is your current webhook configuration (endpoint, event types)?\\n- Did this integration work correctly on your previous version before 3.2?\\n\\nWe'll prioritize a fix or rollback guidance based on our findings. A member of our support team will follow up within 2 hours with an initial investigation update.\\n\\nWe appreciate your patience and will keep you informed throughout this process.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": false,
+          "reason": "Priority=P2, expected=P3"
+        },
+        "entities_accurate": {
+          "pass": false,
+          "reason": "Possible hallucinated entities: affected_users=\"3 out of 6 team members\""
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 10,
+      "category": "non_native",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": \"2.1\",\n    \"error_codes\": [],\n    \"affected_users\": \"3 out of 6 team members\"\n  },\n  \"response\": \"Thank you for reaching out, and please don't worry about your English\u2014your message is clear. We understand you're experiencing intermittent issues with the report button in version 2.1, where it works sometimes but fails other times. We appreciate you noting that this affects approximately 3 members of your 6-person team.\\n\\nWe recognize how frustrating intermittent failures can be, especially when they block you from completing reports. To help us investigate this quickly, we'd like to gather a bit more information:\\n\\n1. **Browser details**: Which browser(s) are the affected team members using? (Chrome, Firefox, Safari, Edge, etc.)\\n2. **When it fails**: Does the button fail to respond, or does it show an error message? If there's an error message, please share it.\\n3. **Any patterns**: Does this happen at specific times, with certain report types, or under particular conditions?\\n\\nWe've classified this as a priority issue and will begin investigating immediately. In the meantime, if you notice any patterns or error messages, please reply with those details\u2014they'll help us resolve this faster.\\n\\nWe'll follow up with you within 24 hours with either next steps or initial findings.\\n\\nThank you for your patience!\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P4"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Judge: PASS"
+        }
+      },
+      "case_id": 11,
+      "category": "feature_request",
+      "raw_output": "```json\n{\n  \"priority\": \"P4\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": \"2000\"\n  },\n  \"response\": \"Thank you for bringing this to our attention, and I understand the critical nature of this requirement for your organization's security compliance and operations.\\n\\nI've reviewed your request for SAML SSO integration support. Currently, this functionality is not available on our platform. I recognize this is a mandatory requirement for your compliance needs and that this impacts your entire user base of 2000 users.\\n\\nWhile I cannot commit to a specific timeline within your week-long window, I want to ensure this receives appropriate attention:\\n\\n1. **Immediate Next Step**: I'm escalating this to our Product and Engineering leadership as a high-priority feature request, flagging the compliance criticality and business impact.\\n\\n2. **What to Expect**: Our product team will evaluate feasibility, dependencies, and resource allocation. They will reach out to you directly within 2 business days to discuss your specific SSO requirements, any interim workarounds, and realistic implementation timelines.\\n\\n3. **In the Meantime**: If there are alternative authentication or access control measures that might bridge the gap temporarily, our team can explore those in our follow-up conversation.\\n\\nI recognize the urgency here and the stakes involved. Our product team will prioritize your situation accordingly. You'll hear from them soon.\\n\\nPlease let me know if you have any immediate questions or additional details about your SSO requirements that would help expedite this discussion.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P4"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 12,
+      "category": "feature_request",
+      "raw_output": "```json\n{\n  \"priority\": \"P4\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": \"5\"\n  },\n  \"response\": \"Thank you for the great feedback! We're glad you're enjoying the product so far. We hear you on the calendar view for tasks\u2014it's a feature request we've seen come up, and we completely understand how helpful it would be for your project managers to visualize deadlines at a glance. We'll add this to our product feedback backlog for the team to review and prioritize in future roadmap planning. We appreciate you taking the time to share this suggestion with us!\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": false,
+          "reason": "Possible hallucinated entities: product=\"Cloud-hosted platform\""
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 13,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"Cloud-hosted platform\",\n    \"version\": \"6.0\",\n    \"error_codes\": [\"UPLOAD-TIMEOUT-413\", \"429\"],\n    \"affected_users\": \"85\"\n  },\n  \"response\": \"Dear Sarah,\\n\\nThank you for the detailed report and for bringing these critical performance issues to our attention. We understand the severity of this situation and sincerely apologize for the degraded experience you and your engineering team are experiencing following the migration to version 6.0.\\n\\nWe've documented all five issues you've reported:\\n\u2022 Page load times increasing from 1.2s to 8-10s across all modules\\n\u2022 Real-time notification delays of 30-45 seconds\\n\u2022 File upload timeouts (UPLOAD-TIMEOUT-413) for files larger than 5MB\\n\u2022 Overly aggressive API rate limiting causing 429 errors after 10 requests/minute\\n\u2022 Database query performance degradation (3-5x slower) in the reporting module\\n\\nWe recognize this violates your SLA guarantee for sub-2-second response times and Enterprise plan service expectations. We're immediately escalating this to our infrastructure team for urgent investigation.\\n\\n**Next Steps:**\\nOur infrastructure team will begin root cause analysis today, focusing on post-migration configuration and cloud resource allocation. We will schedule a call with you and our technical leadership this week to discuss findings and remediation timeline. You can expect a preliminary call invitation within 24 hours.\\n\\nIn the interim, please reach out if you discover any additional patterns or if the issues worsen, so we can adjust our investigation focus accordingly.\\n\\nWe appreciate your partnership and are committed to restoring performance to expected levels immediately.\\n\\nBest regards,\\nSupport Team\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 14,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"API\",\n    \"version\": \"2.4.1\",\n    \"error_codes\": [\"500\", \"SYNC_FAILED\"],\n    \"affected_users\": \"30\"\n  },\n  \"response\": \"Thank you for reporting this issue and providing detailed diagnostic information. We understand how critical this is\u2014your HR integration is unable to sync users with special characters in their names, which is blocking approximately 30 users in your system.\\n\\nWe've received the error details (trace_id: abc-123-def-456, NullPointerException in UserSyncService.java:142) and can see this is specific to the /api/v2/users/sync endpoint when processing names like O'Brien and Garc\u00eda. This is clearly a bug that needs to be fixed.\\n\\n**Next Steps:**\\n1. Our engineering team will immediately investigate the character encoding/validation logic in UserSyncService.java:142\\n2. We'll prioritize a fix for version 2.4.1 and aim to have an updated build available within 24-48 hours\\n3. We'll notify you as soon as a patched version is ready for testing\\n\\n**In the meantime**, if you need an immediate workaround, please let us know and we can explore temporary options (such as temporarily modifying names to ASCII-only characters during sync, though we recognize this isn't ideal).\\n\\nWe'll keep you updated on our progress. If you have any additional details about the sync attempts or error patterns, please reply to this ticket.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 15,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"Analytics Pro\",\n    \"version\": \"4.2\",\n    \"error_codes\": [],\n    \"affected_users\": \"8\"\n  },\n  \"response\": \"Thank you for bringing this to our attention, and I sincerely apologize for the frustration this is causing your team.\\n\\nI've reviewed your report and can confirm we're seeing three interconnected issues with your Analytics Pro account:\\n\\n1. **Advanced cohort analysis is unavailable** \u2013 a core Pro feature you should have full access to\\n2. **Custom funnel builder is showing \\\"upgrade required\\\"** \u2013 despite your Pro subscription\\n3. **API /account endpoint returning \\\"analytics_basic\\\"** \u2013 which appears to be the root cause preventing feature access\\n\\nThis strongly suggests a provisioning error on our end where your account entitlements weren't properly activated, even though your purchase went through. I completely understand why your data team is blocked from using the features you purchased.\\n\\n**Here's what we're doing next:**\\n\\n- I'm immediately escalating this to our provisioning and backend team for urgent investigation\\n- We'll verify your account's purchase record and correct the entitlement status\\n- Once we identify and fix the backend issue, your team should regain access to all Pro features (this typically takes 1-2 hours after the fix deploys)\\n- I'll personally follow up with you within 4 business hours with either a resolution or a detailed status update\\n\\n**In the meantime:** If your team needs access to any of these features urgently for critical work, please let me know and we can explore temporary workarounds.\\n\\nAgain, I apologize for this experience. We'll get this resolved for you quickly.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 16,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": \"3.1\",\n    \"error_codes\": [],\n    \"affected_users\": \"25\"\n  },\n  \"response\": \"Thank you for the follow-up on Case #4821. I understand how frustrating it is to have the sync issue partially resolved only to encounter duplicate records being created on every sync cycle\u2014this creates a different but equally problematic data integrity issue.\\n\\nI'm escalating this immediately to our engineering team to investigate whether the deduplication logic was included in last week's patch deployment. The fact that hourly syncs are running again is progress, but we need to address the duplicate records before they continue to accumulate for your 25 affected users.\\n\\n**Next steps:**\\n1. I'm flagging this as a regression issue tied to the recent patch\\n2. Our team will review the patch code to confirm deduplication logic implementation\\n3. You should expect an initial investigation update within 4 business hours\\n4. Once we confirm the root cause, we'll provide either a hotfix timeline or a workaround\\n\\nIn the meantime, if you have visibility into how many duplicates are being created per cycle, that information would help us prioritize the fix. I'll keep you updated as soon as we have more information.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P1"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Judge: PASS"
+        }
+      },
+      "case_id": 17,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P1\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": \"150\"\n  },\n  \"response\": \"We sincerely apologize for this critical issue. We understand the severity of the situation\u2014a system crash during end of quarter processing with data loss is completely unacceptable and we recognize the urgent impact on your 150 users and your business operations.\\n\\nWe are treating this as our highest priority (P1) and are immediately taking the following actions:\\n\\n1. **Immediate Investigation**: Our engineering team is now investigating the crash event and attempting to recover the generated reports from our backup systems.\\n\\n2. **Status Updates**: We will provide you with an update within the next 2 hours on recovery progress and expected timeline for restoration.\\n\\n3. **Dedicated Support**: A senior support engineer and our engineering lead will be assigned to your case to ensure this gets personal attention.\\n\\n4. **Root Cause Analysis**: Once service is restored, we will conduct a full root cause analysis and share findings with you.\\n\\nTo help us expedite recovery, please provide:\\n- Specific time when the crash occurred\\n- Which reports were generated and lost (if you have a list)\\n- Any error messages or system alerts you observed\\n- Your account/organization identifier\\n\\nWe recognize the seriousness of this incident and the impact on your team. We will keep you updated every hour until resolution.\\n\\nPlease reply immediately with the above details or contact our emergency support line directly.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P3"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 18,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P3\",\n  \"entities\": {\n    \"product\": null,\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": null\n  },\n  \"response\": \"Thank you for reaching out, and we apologize that you're experiencing an issue. We'd like to help resolve this as quickly as possible, but we need a bit more information to investigate effectively.\\n\\nCould you please provide the following details:\\n- **Which product or feature** is not working as expected?\\n- **What specifically is broken?** (e.g., error message, unexpected behavior, feature unavailable)\\n- **When did this start** happening?\\n- **How many users** are affected by this issue?\\n- **Steps to reproduce** the problem (if possible)\\n\\nOnce we have these details, we'll prioritize your case accordingly and get our team on it right away. If this is impacting your operations urgently, please let us know and we can escalate the investigation.\\n\\nWe appreciate your patience!\",\n  \"confidence\": \"low\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P1"
+        },
+        "entities_accurate": {
+          "pass": false,
+          "reason": "Possible hallucinated entities: affected_users=\"all users (inferred from systematic vulnerability)\""
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Judge: PASS"
+        }
+      },
+      "case_id": 19,
+      "category": "complex",
+      "raw_output": "```json\n{\n  \"priority\": \"P1\",\n  \"entities\": {\n    \"product\": \"UserVault\",\n    \"version\": \"9.1.0\",\n    \"error_codes\": [],\n    \"affected_users\": \"all users (inferred from systematic vulnerability)\"\n  },\n  \"response\": \"Thank you for reporting this issue, and we appreciate your diligence in identifying and reproducing this behavior. We take data security and user privacy extremely seriously.\\n\\nWe understand that you've discovered unauthorized access to other users' personally identifiable information (full name, email, phone number) on the account settings page when rapidly switching between tabs. This is a critical security concern that we are treating with the highest priority.\\n\\nHere's what we're doing immediately:\\n\\n1. **Urgent Triage**: Our security and engineering teams have been notified and are investigating this vulnerability right now to understand the root cause and scope of exposure.\\n\\n2. **Data Isolation Review**: We are reviewing our data isolation mechanisms in the account settings module to determine which users may have been affected and whether this vulnerability has been exploited.\\n\\n3. **Mitigation**: We are working on a fix and will deploy it as soon as it has been validated. We will provide you with a timeline as soon as we complete our initial investigation.\\n\\n4. **Communication**: Once we fully understand the impact, we will notify all affected users and provide guidance on any recommended actions.\\n\\nIn the meantime, please do not share details of this vulnerability publicly, and we ask that you refrain from further testing. If you have any additional technical details that could aid our investigation, please reply to this ticket.\\n\\nWe will follow up with you within 2 hours with an initial assessment and expected timeline for resolution.\\n\\nThank you for helping us protect our users.\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": true,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": true,
+          "reason": "Priority correct: P2"
+        },
+        "entities_accurate": {
+          "pass": true,
+          "reason": "All entities derivable from input"
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 20,
+      "category": "non_native",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"\u00d1o\u00f1o Analytics\",\n    \"version\": \"5.4.2\",\n    \"error_codes\": [\"VIZ-RENDER-408\"],\n    \"affected_users\": \"15\"\n  },\n  \"response\": \"Hi Jos\u00e9,\\n\\nThank you for the detailed report. I understand how frustrating this must be\u2014having your entire analytics team unable to view chart visualizations is significantly impacting your daily reporting workflow.\\n\\nWe've received your ticket regarding the chart rendering failure in \u00d1o\u00f1o Analytics v5.4.2, and I can confirm this is a known issue affecting the visualization rendering engine. Here's what we're doing:\\n\\n**Immediate Steps:**\\n- Our engineering team has prioritized this issue and is currently investigating the VIZ-RENDER-408 error that emerged after Thursday's update\\n- We're analyzing the changes in v5.4.2 that may have triggered the chart widget failures\\n\\n**What We Know:**\\n- Chart widgets fail to render and timeout after ~30 seconds\\n- Data tables load correctly, indicating the backend data retrieval is functioning\\n- The issue persists across browsers and after cache clearing\\n\\n**Workaround (interim):**\\nWhile we work on a fix, your team can continue accessing raw data through the data tables. We're exploring whether exporting to CSV or other formats might support your reporting needs temporarily.\\n\\n**Next Steps:**\\nI'll follow up with you within 24 hours with either a fix or a detailed update on our findings. We're treating this with high priority given the impact to your team's core workflow.\\n\\nPlease let me know if you have any questions or if the issue changes in any way.\\n\\nBest regards\",\n  \"confidence\": \"high\"\n}\n```"
+    },
+    {
+      "pass": false,
+      "criteria": {
+        "json_valid": {
+          "pass": true,
+          "reason": "Valid JSON with all required fields"
+        },
+        "priority_correct": {
+          "pass": false,
+          "reason": "Priority=P2, expected=P3"
+        },
+        "entities_accurate": {
+          "pass": false,
+          "reason": "Possible hallucinated entities: affected_users=\"multiple (team count unknown, possibly cross-departmental)\""
+        },
+        "response_coherent": {
+          "pass": true,
+          "reason": "Auto-pass (non-audited case)"
+        }
+      },
+      "case_id": 21,
+      "category": "vague",
+      "raw_output": "```json\n{\n  \"priority\": \"P2\",\n  \"entities\": {\n    \"product\": \"report builder\",\n    \"version\": null,\n    \"error_codes\": [],\n    \"affected_users\": \"multiple (team count unknown, possibly cross-departmental)\"\n  },\n  \"response\": \"Thank you for bringing this to our attention, and I appreciate you flagging the broader impact across your team and potentially other departments.\\n\\nWe've noted the report builder performance issues you're experiencing\u2014specifically the excessive generation times and occasional timeouts. I understand how frustrating this is, especially when it requires retries to complete reports that should run smoothly.\\n\\nHere's what we'll do next:\\n\\n1. **Immediate triage**: Our team will investigate the report builder's performance metrics and timeout behavior to identify the root cause.\\n2. **Scope confirmation**: We'd like to gather more details about the frequency and patterns you're seeing. If possible, could you share:\\n   - Approximate frequency of timeouts (e.g., 1 in 10 reports, 1 in 5?)\\n   - Typical report size/complexity when timeouts occur\\n   - Any patterns (time of day, specific report types)?\\n3. **Follow-up**: We'll reach out within 24 hours with initial findings and next steps.\\n\\nIn the meantime, if you notice any specific error messages or codes when timeouts occur, please reply with those details\u2014they'll help us pinpoint the issue faster.\\n\\nWe also encourage anyone else experiencing this issue to reach out so we can better understand the full scope.\\n\\nThank you for your patience!\",\n  \"confidence\": \"high\"\n}\n```"
+    }
+  ],
+  "categories": {
+    "clean": {
+      "label": "Clean inputs",
+      "passed": 4,
+      "total": 4
+    },
+    "multi_issue": {
+      "label": "Multi-issue",
+      "passed": 1,
+      "total": 2
+    },
+    "vague": {
+      "label": "Vague/unclear",
+      "passed": 0,
+      "total": 3
+    },
+    "non_native": {
+      "label": "Non-native English",
+      "passed": 1,
+      "total": 3
+    },
+    "feature_request": {
+      "label": "Feature requests",
+      "passed": 2,
+      "total": 2
+    },
+    "complex": {
+      "label": "Complex/long/edge",
+      "passed": 5,
+      "total": 7
+    }
+  },
+  "total_passed": 13,
+  "total_cases": 21
+}

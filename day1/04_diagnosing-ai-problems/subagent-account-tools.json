@@ -2,7 +2,7 @@
   "tools": [
     {
       "name": "get_ticket",
-      "description": "Gets a ticket",
+      "description": "Fetches the full ticket record by ID: subject, body, submitter email, status, and timestamps.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -13,7 +13,7 @@
     },
     {
       "name": "lookup_customer_by_email",
-      "description": "Customer lookup",
+      "description": "Finds the customer account from the ticket submitter's email address and returns their customer_id and name.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -24,7 +24,7 @@
     },
     {
       "name": "check_sso_config",
-      "description": "SSO config",
+      "description": "Returns the customer's SSO/SAML configuration: identity provider, status, certificate upload and expiry dates, last successful login, and the specific error if auth is currently failing. Returns status 'not_configured' if the workspace doesn't use SSO.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -35,7 +35,7 @@
     },
     {
       "name": "check_audit_log",
-      "description": "Audit log query",
+      "description": "Returns recent security/account events for the customer (logins, 2FA challenges, permission changes, plan changes), each with a timestamp, event type, and acting user. Filter with event_type and/or after; results are capped by limit.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -49,7 +49,7 @@
     },
     {
       "name": "get_workspace_account_summary",
-      "description": "Workspace summary. TODO: merge with get_customer_details?",
+      "description": "Returns workspace-level account stats: seats used vs. limit, number of admins, SSO status, and workspace creation date. Use for seat-limit and workspace-health questions.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -60,7 +60,7 @@
     },
     {
       "name": "list_workspace_users",
-      "description": "Lists users",
+      "description": "Lists users in the customer's workspace with their role and last login time. Optionally filter by role (admin, member, viewer) — e.g. to confirm the ticket requester is an admin before acting on a sensitive request.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -72,7 +72,7 @@
     },
     {
       "name": "modify_permissions",
-      "description": "Changes a user's role.",
+      "description": "Actually changes a user's role (admin, member, viewer) in the workspace. This takes effect immediately — confirm the requester is authorized to make this change first.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -85,7 +85,7 @@
     },
     {
       "name": "reset_2fa",
-      "description": "2FA reset",
+      "description": "Actually clears a user's existing 2FA enrollment so they can re-register a new authenticator. Use when a user is locked out of 2FA, after confirming their identity via the audit log or ticket context.",
       "input_schema": {
         "type": "object",
         "properties": {

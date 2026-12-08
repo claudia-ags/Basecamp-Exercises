@@ -1,64 +1,8 @@
 {
   "tools": [
     {
-      "name": "get_customer",
-      "description": "Get customer information",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "id": {"type": "string"}
-        },
-        "required": ["id"]
-      }
-    },
-    {
-      "name": "fetch_customer_details",
-      "description": "Fetches customer details",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "customer_id": {"type": "string"}
-        },
-        "required": ["customer_id"]
-      }
-    },
-    {
-      "name": "fetch_customer_v2_databricks",
-      "description": "Queries the Databricks warehouse. v2 endpoint, use this not the old one.",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "customer_id": {"type": "string"},
-          "lookback_days": {"type": "integer"}
-        },
-        "required": ["customer_id"]
-      }
-    },
-    {
-      "name": "lookup_customer_info",
-      "description": "Look up customer info by ID or email",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "identifier": {"type": "string"}
-        },
-        "required": ["identifier"]
-      }
-    },
-    {
-      "name": "customer_data_retrieval",
-      "description": "Retrieves customer data.",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "cust": {"type": "string"}
-        },
-        "required": ["cust"]
-      }
-    },
-    {
       "name": "get_ticket",
-      "description": "Gets a ticket",
+      "description": "Fetches the full ticket record by ID: subject, body, submitter email, status, and timestamps. Call this first for any ticket.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -68,8 +12,30 @@
       }
     },
     {
+      "name": "lookup_customer_info",
+      "description": "Looks up a customer by ID or email and returns account basics: customer_id, name, plan tier, tier start date, seats used, and SSO provider/status. Use this to identify who filed the ticket and which account they belong to.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "identifier": {"type": "string", "description": "Customer ID or submitter email address"}
+        },
+        "required": ["identifier"]
+      }
+    },
+    {
+      "name": "fetch_customer_details",
+      "description": "Returns billing-oriented account details for a customer_id: MRR, signup date, primary and billing contacts, and seat usage vs. limit. Use alongside lookup_customer_info when you need contract/contact details, not just plan tier.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "customer_id": {"type": "string"}
+        },
+        "required": ["customer_id"]
+      }
+    },
+    {
       "name": "search_prior_tickets",
-      "description": "Searches tickets",
+      "description": "Searches this customer's past tickets by keyword, to check whether the same issue was already reported or resolved before.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -81,66 +47,8 @@
       }
     },
     {
-      "name": "helper",
-      "description": "General helper function",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "action": {"type": "string"},
-          "params": {"type": "object"}
-        },
-        "required": ["action"]
-      }
-    },
-    {
-      "name": "process",
-      "description": "Process a request",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "input": {"type": "string"}
-        },
-        "required": ["input"]
-      }
-    },
-    {
-      "name": "check_entitlements",
-      "description": "Takes a customer_id and returns entitlements",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "customer_id": {"type": "string"},
-          "feature": {"type": "string"}
-        },
-        "required": ["customer_id"]
-      }
-    },
-    {
-      "name": "get_data",
-      "description": "Gets data",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "type": {"type": "string"},
-          "id": {"type": "string"}
-        },
-        "required": ["type", "id"]
-      }
-    },
-    {
-      "name": "tool_3_v2",
-      "description": "Updated version of tool_3. Use this instead of tool_3.",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "q": {"type": "string"}
-        },
-        "required": ["q"]
-      }
-    },
-    {
       "name": "check_system_status",
-      "description": "System status check",
+      "description": "Checks whether a Meridian system (api, dashboard, webhooks, sso, or all) currently has a known outage or incident. Use to rule out a platform-wide issue before assuming the problem is account-specific.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -151,7 +59,7 @@
     },
     {
       "name": "spawn_specialist",
-      "description": "Spawns a specialist agent for the given category.",
+      "description": "Delegates this ticket to a specialist for one category (billing, technical, or account), who will investigate and act with their own deeper tools. Call this once per category the ticket actually touches — call it again for a second category if the ticket spans more than one.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -166,7 +74,7 @@
     },
     {
       "name": "write_response",
-      "description": "Writes the response.",
+      "description": "Sends the final customer-facing reply and closes the ticket with a resolution_status: 'resolved' only if every issue raised was actually fixed or verified by a specialist, 'escalated' if a human still needs to act, or 'needs_info' if you're waiting on the customer.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -179,7 +87,7 @@
     },
     {
       "name": "escalate_to_human",
-      "description": "Escalates to a human.",
+      "description": "Hands the ticket to a human agent with a reason (needs_code_change, security, customer_escalation, or agent_stuck) and a summary of what you found. Use when something is genuinely outside what a specialist can fix.",
       "input_schema": {
         "type": "object",
         "properties": {
@@ -188,17 +96,6 @@
           "summary_for_human": {"type": "string"}
         },
         "required": ["ticket_id", "reason", "summary_for_human"]
-      }
-    },
-    {
-      "name": "validate",
-      "description": "Validates",
-      "input_schema": {
-        "type": "object",
-        "properties": {
-          "data": {"type": "string"}
-        },
-        "required": ["data"]
       }
     }
   ]
