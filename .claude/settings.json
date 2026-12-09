@@ -2,7 +2,12 @@
   "permissions": {
     "allow": [
       "Bash(python3)",
-      "Bash(python3 -c ' *)"
+      "Bash(python3 -c ' *)",
+      "Bash(git checkout *)",
+      "Bash(cp day2/01_evals/Building_an_Eval.ipynb /tmp/claude-1000/-home-ubuntu-Basecamp-Exercises/933ba048-5484-496c-ac36-ecc75026444d/scratchpad/Building_an_Eval_test.ipynb)",
+      "Bash(uv run *)",
+      "Bash(uv pip *)",
+      "Bash(uv run --no-sync --with nbformat --with nbclient python3 -c ' *)"
     ]
   }
 }
